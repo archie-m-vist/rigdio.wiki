@@ -34,7 +34,7 @@ A line can have any number of conditions, and all must be satisfied for the matc
 
 # Conditions
 ## Goals condition
-The only proper condition supported in v0.1a is "goals". A goals token starts with "goals" and is followed by an operator (>, <, >=, <=, =) and a number. If the named player has scored a number of goals satisfying the condition, this will be true.
+The only proper condition supported in v0.1a is `goals`. A goals token starts with the string `goals` and is followed by an operator (>, <, >=, <=, =) and a number. If the named player has scored a number of goals satisfying the condition, this will be true.
 
 ## Not condition
-It is possible to add "Not" to the beginning of a conditional statement to take the negation of its result.
+It is possible to add `not` to the beginning of a conditional statement to take the negation of its result.
