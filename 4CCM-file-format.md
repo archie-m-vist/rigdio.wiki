@@ -1,4 +1,3 @@
-# The .4ccm Format
 A "rigdio export" consists of two things: your music files, and the .4ccm file for your team. The rigdio program looks for .4ccm files: these are semicolon-separated value files which contain information on which files to play under which circumstances. Files are looked for in the same directory as the loaded .4ccm file.
 
 As an example, the following is the /m/ .4ccm:
