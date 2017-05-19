@@ -2,6 +2,9 @@ A "rigdio export" consists of two things: your music files, and the .4ccm file f
 
 As an example, the following is the /m/ .4ccm:
 
+    # team name; optional, must be first non-empty, non-comment line in file
+    # if not provided, file name will be used
+    name;m
     # default anthem
     anthem;manthem.mp3
     # default goalhorn
@@ -33,10 +36,16 @@ A line can have any number of conditions, and all must be satisfied for the matc
 
 # Conditions
 ## Goals condition
-A goals token starts with the string `goals` and is followed by an operator (>, <, >=, <=, =) and a number. If the named player has scored a number of goals satisfying the condition, this will be true.
+`goals OP N`, where OP is a comparison operator (`=`, `!=`, `>`, `<`, `>=`, `<=`) and N is any number. If the named player has scored a number of goals satisfying the condition, this will be true.
 
 ## Not condition
-It is possible to add `not` to the beginning of a conditional statement to take the negation of its result.
+Putting `not` before a condition will make it only play when that condition would normally forbid it.
 
 ## Start condition
 `start mm:ss`, where `mm:ss` is a time in minutes and seconds, will start a song at the given time when it is first played.
+
+## Opponent condition
+`opponent teamname` will cause this song only to be played when the opposing team is /teamname/.
+
+## Comeback condition
+`comeback` takes no arguments, and will cause the song to only be played when the scoring team had fewer goals than the opponent.
